@@ -1,6 +1,6 @@
 # 建议起手文件
 
-- submission/requirements.md
-- submission/architecture.md
-- submission/roadmap.md
-- submission/demo_cases.md
+- submission/webhook_handler.py
+- submission/message_router.py
+- submission/tool_adapter.py
+- submission/permission_rules.md

@@ -1,8 +1,8 @@
 # 项目课程：项目 12：课程咨询与推荐 Agent 训练任务
 
 - 项目名：`project-12-course-consulting-agent`
-- 目标：把 项目 12：课程咨询与推荐 Agent 从项目蓝图推进成一个可执行、可展示、可面试表达的项目。
-- 建议开始时间：建议在 Day 45 后作为扩展项目或项目 3 方向推进。
+- 目标：把课程咨询与推荐 Agent 做成需求收集、课程推荐、咨询摘要和业务动作闭环。
+- 建议开始时间：建议作为教育咨询 / 业务转化方向扩展项目，在 Day 45 之后推进。
 
 ## 你要完成什么
 
@@ -12,17 +12,17 @@
 
 ## 阶段推进参考
 
-- 阶段 1：明确业务目标、用户、边界和最小版本范围。
-- 阶段 2：准备数据、接口、工具和基础目录结构。
-- 阶段 3：实现核心工作流或核心交互闭环。
-- 阶段 4：补日志、badcase、README、架构图和演示材料。
+- 阶段 1：实现用户需求收集和课程知识库，定义用户画像状态与课程卡片输出格式。
+- 阶段 2：实现基于规则或简单打分的课程推荐链路，输出推荐理由而不是只给结果。
+- 阶段 3：加入咨询摘要、留资 / 预下单等业务动作，并设计人工确认或转人工节点。
+- 阶段 4：整理咨询到推荐再到动作的闭环展示材料，补业务指标和 badcase 复盘说明。
 
 ## 建议起手文件
 
-- submission/requirements.md
-- submission/architecture.md
-- submission/roadmap.md
-- submission/demo_cases.md
+- submission/need_profile.py
+- submission/course_ranker.py
+- submission/consult_summary.md
+- submission/conversion_flow.md
 
 ## 提交要求
 

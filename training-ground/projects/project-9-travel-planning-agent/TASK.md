@@ -1,8 +1,8 @@
 # 项目课程：项目 9：差旅规划 Agent 训练任务
 
 - 项目名：`project-9-travel-planning-agent`
-- 目标：把 项目 9：差旅规划 Agent 从项目蓝图推进成一个可执行、可展示、可面试表达的项目。
-- 建议开始时间：建议在 Day 45 后作为扩展项目或项目 3 方向推进。
+- 目标：把差旅规划 Agent 做成信息收集、工具查询、行程汇总、失败兜底和人工确认闭环。
+- 建议开始时间：建议作为工作流 / 多工具集成方向扩展项目，在 Day 45 之后推进。
 
 ## 你要完成什么
 
@@ -12,17 +12,17 @@
 
 ## 阶段推进参考
 
-- 阶段 1：明确业务目标、用户、边界和最小版本范围。
-- 阶段 2：准备数据、接口、工具和基础目录结构。
-- 阶段 3：实现核心工作流或核心交互闭环。
-- 阶段 4：补日志、badcase、README、架构图和演示材料。
+- 阶段 1：实现出发地、目的地、日期等输入收集与状态对象定义，明确最小规划流程。
+- 阶段 2：实现天气、时间、路线等工具查询链路，并输出结构化差旅建议而不是零散结果。
+- 阶段 3：加入预算 / 偏好输入、往返行程、失败兜底和人工确认节点，体现真实规划流程。
+- 阶段 4：整理工作流图、工具错误样例、行程样例和展示材料，说明系统如何处理多步规划。
 
 ## 建议起手文件
 
-- submission/requirements.md
-- submission/architecture.md
-- submission/roadmap.md
-- submission/demo_cases.md
+- submission/trip_state.py
+- submission/planner_workflow.py
+- submission/toolbox.py
+- submission/fallback_cases.md
 
 ## 提交要求
 

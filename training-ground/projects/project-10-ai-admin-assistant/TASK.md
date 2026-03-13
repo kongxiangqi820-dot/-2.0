@@ -1,8 +1,8 @@
 # 项目课程：项目 10：AI 行政助理 训练任务
 
 - 项目名：`project-10-ai-admin-assistant`
-- 目标：把 项目 10：AI 行政助理 从项目蓝图推进成一个可执行、可展示、可面试表达的项目。
-- 建议开始时间：建议在 Day 45 后作为扩展项目或项目 3 方向推进。
+- 目标：把 AI 行政助理做成制度问答、流程指引、通知 / 邮件生成和常见行政任务辅助闭环。
+- 建议开始时间：建议作为企业效率 / 行政支持方向扩展项目，在 Day 45 之后推进。
 
 ## 你要完成什么
 
@@ -12,17 +12,17 @@
 
 ## 阶段推进参考
 
-- 阶段 1：明确业务目标、用户、边界和最小版本范围。
-- 阶段 2：准备数据、接口、工具和基础目录结构。
-- 阶段 3：实现核心工作流或核心交互闭环。
-- 阶段 4：补日志、badcase、README、架构图和演示材料。
+- 阶段 1：实现员工手册 / 制度知识库和问题分类，区分制度问答、流程指引和通知生成请求。
+- 阶段 2：实现通知 / 邮件 / 行政说明模板生成链路，支持结构化输入和固定输出格式。
+- 阶段 3：加入简单流程引导、表单辅助或审批信息查询模拟，并记录 badcase 和使用边界。
+- 阶段 4：整理制度问答样例、通知样例、流程样例和展示材料，突出效率提升与企业可用性。
 
 ## 建议起手文件
 
-- submission/requirements.md
-- submission/architecture.md
-- submission/roadmap.md
-- submission/demo_cases.md
+- submission/intent_classifier.py
+- submission/policy_retriever.py
+- submission/notice_templates.py
+- submission/process_guides.md
 
 ## 提交要求
 

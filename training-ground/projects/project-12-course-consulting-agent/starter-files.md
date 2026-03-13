@@ -1,6 +1,6 @@
 # 建议起手文件
 
-- submission/requirements.md
-- submission/architecture.md
-- submission/roadmap.md
-- submission/demo_cases.md
+- submission/need_profile.py
+- submission/course_ranker.py
+- submission/consult_summary.md
+- submission/conversion_flow.md

@@ -1,8 +1,8 @@
 # 项目课程：项目 11：物流问答与查询 Agent 训练任务
 
 - 项目名：`project-11-logistics-qa-agent`
-- 目标：把 项目 11：物流问答与查询 Agent 从项目蓝图推进成一个可执行、可展示、可面试表达的项目。
-- 建议开始时间：建议在 Day 45 后作为扩展项目或项目 3 方向推进。
+- 目标：把物流问答与查询 Agent 做成知识问答、状态查询、异常解释和客服边界闭环。
+- 建议开始时间：建议作为企业问答 / 客服方向扩展项目，在 Day 45 之后推进。
 
 ## 你要完成什么
 
@@ -12,17 +12,17 @@
 
 ## 阶段推进参考
 
-- 阶段 1：明确业务目标、用户、边界和最小版本范围。
-- 阶段 2：准备数据、接口、工具和基础目录结构。
-- 阶段 3：实现核心工作流或核心交互闭环。
-- 阶段 4：补日志、badcase、README、架构图和演示材料。
+- 阶段 1：实现 FAQ / 规则知识库和意图判断，先区分知识问答与状态查询请求。
+- 阶段 2：实现运单 / 订单查询模拟工具，输出结构化物流状态和解释字段。
+- 阶段 3：加入异常物流场景处理，比如延误、地址异常、揽收失败，并设计转人工边界。
+- 阶段 4：整理评测样例、异常样例、拒答策略和客服闭环材料，用于项目展示与面试表达。
 
 ## 建议起手文件
 
-- submission/requirements.md
-- submission/architecture.md
-- submission/roadmap.md
-- submission/demo_cases.md
+- submission/intent_router.py
+- submission/shipment_tool.py
+- submission/exception_flow.md
+- submission/eval_cases.md
 
 ## 提交要求
 

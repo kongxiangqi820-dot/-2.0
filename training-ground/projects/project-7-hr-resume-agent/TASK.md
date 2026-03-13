@@ -1,8 +1,8 @@
 # 项目课程：项目 7：HR 简历筛选 / 推荐 Agent 训练任务
 
 - 项目名：`project-7-hr-resume-agent`
-- 目标：把 项目 7：HR 简历筛选 / 推荐 Agent 从项目蓝图推进成一个可执行、可展示、可面试表达的项目。
-- 建议开始时间：建议在 Day 45 后作为扩展项目或项目 3 方向推进。
+- 目标：把 HR 简历筛选 / 推荐 Agent 做成简历解析、岗位匹配、结构化评分和候选排序闭环。
+- 建议开始时间：建议作为招聘 / 文档解析方向扩展项目，在 Day 45 之后推进。
 
 ## 你要完成什么
 
@@ -12,17 +12,17 @@
 
 ## 阶段推进参考
 
-- 阶段 1：明确业务目标、用户、边界和最小版本范围。
-- 阶段 2：准备数据、接口、工具和基础目录结构。
-- 阶段 3：实现核心工作流或核心交互闭环。
-- 阶段 4：补日志、badcase、README、架构图和演示材料。
+- 阶段 1：实现简历文本提取和岗位要求输入，统一候选人和岗位的结构化字段。
+- 阶段 2：实现岗位匹配与评分链路，输出维度分数、匹配说明和风险提示，而不是只给总分。
+- 阶段 3：加入多候选排序、结果导出和 badcase 分类，处理格式差异、字段缺失和模糊经历描述。
+- 阶段 4：整理结构化对比样例、评分解释样例和导出样例，用于项目展示与面试表达。
 
 ## 建议起手文件
 
-- submission/requirements.md
-- submission/architecture.md
-- submission/roadmap.md
-- submission/demo_cases.md
+- submission/resume_parser.py
+- submission/job_schema.py
+- submission/match_scorer.py
+- submission/ranking_export.md
 
 ## 提交要求
 

@@ -1,8 +1,8 @@
 # 项目课程：项目 5：营销内容 Agent 训练任务
 
 - 项目名：`project-5-marketing-content-agent`
-- 目标：把 项目 5：营销内容 Agent 从项目蓝图推进成一个可执行、可展示、可面试表达的项目。
-- 建议开始时间：建议在 Day 45 后作为扩展项目或项目 3 方向推进。
+- 目标：把营销内容 Agent 做成素材检索、平台适配、多版本生成、人工审核和复盘闭环。
+- 建议开始时间：建议作为项目 3 方向或营销内容扩展项目，在 Day 45 之后推进。
 
 ## 你要完成什么
 
@@ -12,17 +12,17 @@
 
 ## 阶段推进参考
 
-- 阶段 1：明确业务目标、用户、边界和最小版本范围。
-- 阶段 2：准备数据、接口、工具和基础目录结构。
-- 阶段 3：实现核心工作流或核心交互闭环。
-- 阶段 4：补日志、badcase、README、架构图和演示材料。
+- 阶段 1：定义内容 brief 输入结构，明确标题、正文、标签、评论建议等输出 schema。
+- 阶段 2：实现素材检索与平台模板层，支持至少 2 个平台的内容风格适配和多版本输出。
+- 阶段 3：加入审核规则、人工确认、badcase 分类和内容版本对比，避免只会一键生成。
+- 阶段 4：补效果复盘说明，整理内容样例、平台差异、改稿记录和业务指标讲法。
 
 ## 建议起手文件
 
-- submission/requirements.md
-- submission/architecture.md
-- submission/roadmap.md
-- submission/demo_cases.md
+- submission/content_brief.py
+- submission/material_retriever.py
+- submission/platform_templates.py
+- submission/review_rules.md
 
 ## 提交要求
 

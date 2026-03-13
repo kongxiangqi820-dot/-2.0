@@ -1,8 +1,8 @@
 # 项目课程：项目 4：飞书 / 企业微信 IM 助手 训练任务
 
 - 项目名：`project-4-feishu-im-assistant`
-- 目标：把 项目 4：飞书 / 企业微信 IM 助手 从项目蓝图推进成一个可执行、可展示、可面试表达的项目。
-- 建议开始时间：建议在 Day 45 后作为扩展项目或项目 3 方向推进。
+- 目标：把飞书 / 企业微信 IM 助手做成消息接入、知识问答、工具调用、权限控制和人工确认闭环。
+- 建议开始时间：建议作为项目 3 方向或企业集成扩展项目，在 Day 45 之后推进。
 
 ## 你要完成什么
 
@@ -12,17 +12,17 @@
 
 ## 阶段推进参考
 
-- 阶段 1：明确业务目标、用户、边界和最小版本范围。
-- 阶段 2：准备数据、接口、工具和基础目录结构。
-- 阶段 3：实现核心工作流或核心交互闭环。
-- 阶段 4：补日志、badcase、README、架构图和演示材料。
+- 阶段 1：实现消息接入层，支持群聊 / 私聊消息解析、用户标识提取和基础回调验证。
+- 阶段 2：实现知识问答与工具调用双路线，区分普通问答、知识检索和业务动作请求。
+- 阶段 3：加入权限规则、人工确认点、错误兜底和 request_id / tracing 级别日志。
+- 阶段 4：整理群聊场景、私聊场景、工具执行场景和失败场景的展示材料与面试讲稿。
 
 ## 建议起手文件
 
-- submission/requirements.md
-- submission/architecture.md
-- submission/roadmap.md
-- submission/demo_cases.md
+- submission/webhook_handler.py
+- submission/message_router.py
+- submission/tool_adapter.py
+- submission/permission_rules.md
 
 ## 提交要求
 

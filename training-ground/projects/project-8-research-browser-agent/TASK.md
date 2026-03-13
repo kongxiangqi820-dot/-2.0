@@ -1,8 +1,8 @@
 # 项目课程：项目 8：研究助理 / 浏览器执行 Agent 训练任务
 
 - 项目名：`project-8-research-browser-agent`
-- 目标：把 项目 8：研究助理 / 浏览器执行 Agent 从项目蓝图推进成一个可执行、可展示、可面试表达的项目。
-- 建议开始时间：建议在 Day 45 后作为扩展项目或项目 3 方向推进。
+- 目标：把研究助理 / 浏览器执行 Agent 做成搜索、网页读取、信息抽取、结构化汇总和失败恢复闭环。
+- 建议开始时间：建议作为扩展项目或多步调研方向项目，在 Day 45 之后推进。
 
 ## 你要完成什么
 
@@ -12,17 +12,17 @@
 
 ## 阶段推进参考
 
-- 阶段 1：明确业务目标、用户、边界和最小版本范围。
-- 阶段 2：准备数据、接口、工具和基础目录结构。
-- 阶段 3：实现核心工作流或核心交互闭环。
-- 阶段 4：补日志、badcase、README、架构图和演示材料。
+- 阶段 1：定义研究任务输入、查询计划和结构化输出格式，明确最小闭环只做搜索 + 读取 + 汇总。
+- 阶段 2：实现搜索、网页读取、信息提取和来源去重，保证结果可追溯而不是口头总结。
+- 阶段 3：加入 Planner-Executor 或等价工作流，支持多步收集、结构化汇总和失败回退。
+- 阶段 4：整理引用样例、失败样例、导出样例和面试材料，解释为什么它不是普通搜索脚本。
 
 ## 建议起手文件
 
-- submission/requirements.md
-- submission/architecture.md
-- submission/roadmap.md
-- submission/demo_cases.md
+- submission/research_plan.py
+- submission/page_reader.py
+- submission/source_table.md
+- submission/failure_cases.md
 
 ## 提交要求
 

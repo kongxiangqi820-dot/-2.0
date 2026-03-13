@@ -1,6 +1,6 @@
 # 建议起手文件
 
-- submission/requirements.md
-- submission/architecture.md
-- submission/roadmap.md
-- submission/demo_cases.md
+- submission/intent_router.py
+- submission/product_retriever.py
+- submission/recommendation_flow.md
+- submission/service_boundary.md

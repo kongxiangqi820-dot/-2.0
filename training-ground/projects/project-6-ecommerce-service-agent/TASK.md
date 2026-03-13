@@ -1,8 +1,8 @@
 # 项目课程：项目 6：电商客服 / 导购 Agent 训练任务
 
 - 项目名：`project-6-ecommerce-service-agent`
-- 目标：把 项目 6：电商客服 / 导购 Agent 从项目蓝图推进成一个可执行、可展示、可面试表达的项目。
-- 建议开始时间：建议在 Day 45 后作为扩展项目或项目 3 方向推进。
+- 目标：把电商客服 / 导购 Agent 做成商品问答、FAQ、意图分流、推荐建议和售前售后边界闭环。
+- 建议开始时间：建议作为项目 3 方向或电商业务扩展项目，在 Day 45 之后推进。
 
 ## 你要完成什么
 
@@ -12,17 +12,17 @@
 
 ## 阶段推进参考
 
-- 阶段 1：明确业务目标、用户、边界和最小版本范围。
-- 阶段 2：准备数据、接口、工具和基础目录结构。
-- 阶段 3：实现核心工作流或核心交互闭环。
-- 阶段 4：补日志、badcase、README、架构图和演示材料。
+- 阶段 1：实现商品知识问答与 FAQ 双路线，区分商品信息问题、通用规则问题和业务动作请求。
+- 阶段 2：实现意图分流与导购建议链路，支持商品推荐理由、候选比较和基础用户偏好输入。
+- 阶段 3：加入售前 / 售后分流、订单或售后查询模拟工具、拒答与转人工策略。
+- 阶段 4：整理商品问答样例、推荐样例、异常样例和 badcase 记录，用于展示与面试表达。
 
 ## 建议起手文件
 
-- submission/requirements.md
-- submission/architecture.md
-- submission/roadmap.md
-- submission/demo_cases.md
+- submission/intent_router.py
+- submission/product_retriever.py
+- submission/recommendation_flow.md
+- submission/service_boundary.md
 
 ## 提交要求
 
